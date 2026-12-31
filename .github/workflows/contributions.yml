@@ -1,0 +1,30 @@
+name: Update contributions
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/contributions.yml"]
+
+permissions:
+  contents: write
+
+concurrency: contributions
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/contributions.py "${{ github.repository_owner }}" assets
+      - name: Save the new pictures
+        run: |
+          git add assets/contributions-*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contributions"
+          git push

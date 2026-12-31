@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" role="img" aria-labelledby="t">
+<title id="t">Languages in my projects: Swift 60%, Python 18%, Vue 10%, CSS 5%, JavaScript 3%, Other 4%</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Helvetica,Arial,sans-serif;font-size:29px;fill:#5f5f64}.n{font-weight:700;fill:#1d1d1f}</style>
+<defs><clipPath id="b"><rect x="48" y="46" width="904" height="46" rx="14"/></clipPath></defs>
+<rect width="1000" height="270" rx="24" fill="#f5f5f7"/><g clip-path="url(#b)">
+<rect x="48.0" y="46" width="536.8" height="46" fill="#083f94"/>
+<rect x="588.8" y="46" width="160.7" height="46" fill="#0b6bea"/>
+<rect x="753.6" y="46" width="86.1" height="46" fill="#4aa3ff"/>
+<rect x="843.7" y="46" width="43.7" height="46" fill="#93c8ff"/>
+<rect x="891.3" y="46" width="25.6" height="46" fill="#5fc9d8"/>
+<rect x="920.9" y="46" width="31.1" height="46" fill="#b4bac6"/>
+</g>
+<rect x="48" y="138" width="20" height="20" rx="6" fill="#083f94"/><text x="82" y="158">Swift</text><text class="n" x="318" y="158" text-anchor="end">60%</text>
+<rect x="362" y="138" width="20" height="20" rx="6" fill="#0b6bea"/><text x="396" y="158">Python</text><text class="n" x="632" y="158" text-anchor="end">18%</text>
+<rect x="676" y="138" width="20" height="20" rx="6" fill="#4aa3ff"/><text x="710" y="158">Vue</text><text class="n" x="946" y="158" text-anchor="end">10%</text>
+<rect x="48" y="196" width="20" height="20" rx="6" fill="#93c8ff"/><text x="82" y="216">CSS</text><text class="n" x="318" y="216" text-anchor="end">5%</text>
+<rect x="362" y="196" width="20" height="20" rx="6" fill="#5fc9d8"/><text x="396" y="216">JavaScript</text><text class="n" x="632" y="216" text-anchor="end">3%</text>
+<rect x="676" y="196" width="20" height="20" rx="6" fill="#b4bac6"/><text x="710" y="216">Other</text><text class="n" x="946" y="216" text-anchor="end">4%</text>
+</svg>

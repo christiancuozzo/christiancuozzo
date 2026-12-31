@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/crossword-dark.svg">
-  <img alt="Christian Cuozzo: a crossword where my name crosses ReWord, Swift, Infinito and Nuxt" src="./assets/crossword-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Christian Cuozzo. I build apps and websites." src="./assets/header-light.svg" width="100%">
 </picture>
 
 **I'm Christian**, a Master's student in Computer Engineering from Italy 🇮🇹, with a Bachelor's degree in the same field.
@@ -33,6 +33,24 @@ for people who don't work with computers.
 
 <sub>Both projects live in private repositories.</sub>
 
+## 📊 My contributions, in 3D
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+  <img alt="My GitHub contributions as blue 3D hexagons, with my best days highlighted" src="./assets/contributions-light.svg" width="100%">
+</picture>
+
+<sub>The last 16 weeks, updated every day.</sub>
+
+## 💻 Languages I work with
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
+  <img alt="Share of code by language in my projects" src="./assets/languages-light.svg" width="100%">
+</picture>
+
+<sub>Share of code in ReWord, Infinito di Manuel and a university team project.</sub>
+
 ## 🛠 Technologies and tools
 
 <picture>
@@ -40,7 +58,28 @@ for people who don't work with computers.
   <img alt="Swift, Python, Django, PostgreSQL, Docker, Nginx, Nuxt, Vue, TypeScript, JavaScript, HTML, CSS, Git, GitHub, GitHub Actions" src="https://skillicons.dev/icons?i=swift,python,django,postgres,docker,nginx,nuxtjs,vue,ts,js,html,css,git,github,githubactions&perline=8&theme=light">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark">
+  <img alt="Figma" src="https://skillicons.dev/icons?i=figma&theme=light" height="48">
+</picture>
+<img alt="Miro" src="./assets/miro.svg" height="48">
+
+## 📚 Getting better at
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,nuxtjs,docker,figma&theme=dark">
+  <img alt="Swift, Nuxt, Docker, Figma" src="https://skillicons.dev/icons?i=swift,nuxtjs,docker,figma&theme=light">
+</picture>
+
+## 🚀 Next on my list
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,pytorch,threejs&theme=dark">
+  <img alt="Kotlin, PyTorch, Three.js" src="https://skillicons.dev/icons?i=kotlin,pytorch,threejs&theme=light">
+</picture>
+
 ## 🔍 Where to find me
 
-<a href="https://www.linkedin.com/in/christian-cuozzo-548282272"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" title="LinkedIn" height="48"></a>
-<a href="https://www.instagram.com/christiancuozzo._/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" title="Instagram" height="48"></a>
+<a href="https://www.linkedin.com/in/christian-cuozzo-548282272"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="LinkedIn" height="25"></a>
+&nbsp;
+<a href="https://www.instagram.com/christiancuozzo._/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" title="Instagram" height="25"></a>
