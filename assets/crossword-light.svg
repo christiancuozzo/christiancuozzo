@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" role="img" aria-labelledby="t">
+<title id="t">Christian Cuozzo. A crossword where Christian crosses ReWord, Swift, Infinito and Nuxt.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Helvetica,Arial,sans-serif}
+.l{font-size:20px;font-weight:600;text-anchor:middle}
+@media (prefers-reduced-motion:no-preference){
+.c{animation:in .5s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes in{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+}
+</style>
+<rect width="1000" height="440" rx="24" fill="#f5f5f7"/>
+<text x="48" y="150" font-size="30" font-weight="500" fill="#5f5f64">Hi, I'm</text>
+<text x="45" y="218" font-size="68" font-weight="700" letter-spacing="-2" fill="#1d1d1f">Christian</text>
+<text x="45" y="286" font-size="68" font-weight="700" letter-spacing="-2" fill="#1d1d1f">Cuozzo</text>
+<text x="48" y="338" font-size="27" fill="#5f5f64">I build apps and websites.</text>
+<g class="c" style="animation-delay:0.00s"><rect x="591" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="609.5" y="186.0" fill="#ffffff">C</text></g>
+<g class="c" style="animation-delay:0.06s"><rect x="632" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="650.5" y="186.0" fill="#ffffff">H</text></g>
+<g class="c" style="animation-delay:0.12s"><rect x="673" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="691.5" y="186.0" fill="#ffffff">R</text></g>
+<g class="c" style="animation-delay:0.18s"><rect x="714" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="732.5" y="186.0" fill="#ffffff">I</text></g>
+<g class="c" style="animation-delay:0.24s"><rect x="755" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="773.5" y="186.0" fill="#ffffff">S</text></g>
+<g class="c" style="animation-delay:0.30s"><rect x="796" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="814.5" y="186.0" fill="#ffffff">T</text></g>
+<g class="c" style="animation-delay:0.36s"><rect x="837" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="855.5" y="186.0" fill="#ffffff">I</text></g>
+<g class="c" style="animation-delay:0.42s"><rect x="878" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="896.5" y="186.0" fill="#ffffff">A</text></g>
+<g class="c" style="animation-delay:0.48s"><rect x="919" y="160.5" width="37" height="37" rx="9" fill="#0066cc" stroke="#0066cc"/><text class="l" x="937.5" y="186.0" fill="#ffffff">N</text></g>
+<g class="c" style="animation-delay:0.74s"><rect x="673" y="201.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="691.5" y="227.0" fill="#1d1d1f">E</text></g>
+<g class="c" style="animation-delay:0.82s"><rect x="673" y="242.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="691.5" y="268.0" fill="#1d1d1f">W</text></g>
+<g class="c" style="animation-delay:0.90s"><rect x="673" y="283.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="691.5" y="309.0" fill="#1d1d1f">O</text></g>
+<g class="c" style="animation-delay:0.98s"><rect x="673" y="324.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="691.5" y="350.0" fill="#1d1d1f">R</text></g>
+<g class="c" style="animation-delay:1.06s"><rect x="673" y="365.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="691.5" y="391.0" fill="#1d1d1f">D</text></g>
+<g class="c" style="animation-delay:0.80s"><rect x="755" y="201.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="773.5" y="227.0" fill="#1d1d1f">W</text></g>
+<g class="c" style="animation-delay:0.88s"><rect x="755" y="242.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="773.5" y="268.0" fill="#1d1d1f">I</text></g>
+<g class="c" style="animation-delay:0.96s"><rect x="755" y="283.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="773.5" y="309.0" fill="#1d1d1f">F</text></g>
+<g class="c" style="animation-delay:1.04s"><rect x="755" y="324.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="773.5" y="350.0" fill="#1d1d1f">T</text></g>
+<g class="c" style="animation-delay:1.02s"><rect x="837" y="37.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="855.5" y="63.0" fill="#1d1d1f">I</text></g>
+<g class="c" style="animation-delay:0.94s"><rect x="837" y="78.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="855.5" y="104.0" fill="#1d1d1f">N</text></g>
+<g class="c" style="animation-delay:0.86s"><rect x="837" y="119.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="855.5" y="145.0" fill="#1d1d1f">F</text></g>
+<g class="c" style="animation-delay:0.86s"><rect x="837" y="201.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="855.5" y="227.0" fill="#1d1d1f">N</text></g>
+<g class="c" style="animation-delay:0.94s"><rect x="837" y="242.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="855.5" y="268.0" fill="#1d1d1f">I</text></g>
+<g class="c" style="animation-delay:1.02s"><rect x="837" y="283.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="855.5" y="309.0" fill="#1d1d1f">T</text></g>
+<g class="c" style="animation-delay:1.10s"><rect x="837" y="324.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="855.5" y="350.0" fill="#1d1d1f">O</text></g>
+<g class="c" style="animation-delay:0.92s"><rect x="919" y="201.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="937.5" y="227.0" fill="#1d1d1f">U</text></g>
+<g class="c" style="animation-delay:1.00s"><rect x="919" y="242.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="937.5" y="268.0" fill="#1d1d1f">X</text></g>
+<g class="c" style="animation-delay:1.08s"><rect x="919" y="283.5" width="37" height="37" rx="9" fill="#ffffff" stroke="#d2d2d7"/><text class="l" x="937.5" y="309.0" fill="#1d1d1f">T</text></g>
+</svg>
