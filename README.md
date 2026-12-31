@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img alt="Christian Cuozzo. I build apps and websites." src="./assets/header-light.svg" width="100%">
 </picture>
+</p>
 
 **I'm Christian**, a Master's student in Computer Engineering from Italy 🇮🇹, with a Bachelor's degree in the same field.
 I like to challenge myself by turning ideas into apps and websites that are simple, polished and useful to real people.
@@ -35,48 +37,60 @@ for people who don't work with computers.
 
 ## 📊 My contributions, in 3D
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
   <img alt="My GitHub contributions as blue 3D hexagons, with my best days highlighted" src="./assets/contributions-light.svg" width="100%">
 </picture>
+</p>
 
 <sub>The last 16 weeks, updated every day.</sub>
 
 ## 💻 Languages I work with
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
   <img alt="Share of code by language in my projects" src="./assets/languages-light.svg" width="100%">
 </picture>
+</p>
 
 <sub>Share of code in ReWord, Infinito di Manuel and a university team project.</sub>
 
 ## 🛠 Technologies and tools
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,python,django,postgres,docker,nginx,nuxtjs,vue,ts,js,html,css,git,github,githubactions&perline=8&theme=dark">
-  <img alt="Swift, Python, Django, PostgreSQL, Docker, Nginx, Nuxt, Vue, TypeScript, JavaScript, HTML, CSS, Git, GitHub, GitHub Actions" src="https://skillicons.dev/icons?i=swift,python,django,postgres,docker,nginx,nuxtjs,vue,ts,js,html,css,git,github,githubactions&perline=8&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Cpython%2Cdjango%2Cpostgres%2Cdocker%2Cnginx%2Cnuxtjs%2Cvue%2Cts%2Cjs%2Chtml%2Ccss%2Cgit%2Cgithub%2Cgithubactions&amp;perline=8&amp;theme=dark">
+  <img alt="Swift, Python, Django, PostgreSQL, Docker, Nginx, Nuxt, Vue, TypeScript, JavaScript, HTML, CSS, Git, GitHub, GitHub Actions" src="https://skillicons.dev/icons?i=swift%2Cpython%2Cdjango%2Cpostgres%2Cdocker%2Cnginx%2Cnuxtjs%2Cvue%2Cts%2Cjs%2Chtml%2Ccss%2Cgit%2Cgithub%2Cgithubactions&amp;perline=8&amp;theme=light">
 </picture>
+</p>
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark">
-  <img alt="Figma" src="https://skillicons.dev/icons?i=figma&theme=light" height="48">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&amp;theme=dark">
+  <img alt="Figma" src="https://skillicons.dev/icons?i=figma&amp;theme=light" height="48">
 </picture>
 <img alt="Miro" src="./assets/miro.svg" height="48">
+</p>
 
 ## 📚 Getting better at
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,nuxtjs,docker,figma&theme=dark">
-  <img alt="Swift, Nuxt, Docker, Figma" src="https://skillicons.dev/icons?i=swift,nuxtjs,docker,figma&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Cnuxtjs%2Cdocker%2Cfigma&amp;theme=dark">
+  <img alt="Swift, Nuxt, Docker, Figma" src="https://skillicons.dev/icons?i=swift%2Cnuxtjs%2Cdocker%2Cfigma&amp;theme=light">
 </picture>
+</p>
 
 ## 🚀 Next on my list
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,pytorch,threejs&theme=dark">
-  <img alt="Kotlin, PyTorch, Three.js" src="https://skillicons.dev/icons?i=kotlin,pytorch,threejs&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin%2Cpytorch%2Cthreejs&amp;theme=dark">
+  <img alt="Kotlin, PyTorch, Three.js" src="https://skillicons.dev/icons?i=kotlin%2Cpytorch%2Cthreejs&amp;theme=light">
 </picture>
+</p>
 
 ## 🔍 Where to find me
 
