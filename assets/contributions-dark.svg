@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="t">
-<title id="t">242 contributions in the last year, up to 31 in one day</title>
+<title id="t">250 contributions in the last year, up to 31 in one day</title>
 <defs>
 <radialGradient id="r"><stop offset="0" stop-color="#2997ff" stop-opacity=".30"/><stop offset="1" stop-color="#2997ff" stop-opacity="0"/></radialGradient>
 <clipPath id="c"><rect width="1000" height="560" rx="24"/></clipPath>
@@ -93,6 +93,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",He
 <path d="M182.2 372.2L164.4 382.9V386.9L182.2 376.2z" fill="url(#s00)"/><path d="M164.4 382.9L139.0 379.6V383.6L164.4 386.9z" fill="url(#s01)"/><path d="M139.0 379.6L131.3 365.7V369.7L139.0 383.6z" fill="url(#s02)"/><polygon points="182.2,372.2 164.4,382.9 139.0,379.6 131.3,365.7 149.1,355.0 174.6,358.3" fill="#1c2029"/>
 <g class="b" style="animation-delay:0.36s"><path d="M761.5 302.0L743.7 312.7V389.7L761.5 379.0z" fill="url(#s20)"/><path d="M743.7 312.7L718.2 309.4V386.4L743.7 389.7z" fill="url(#s21)"/><path d="M718.2 309.4L710.6 295.5V372.4L718.2 386.4z" fill="url(#s22)"/><polygon points="761.5,302.0 743.7,312.7 718.2,309.4 710.6,295.5 728.4,284.8 753.8,288.1" fill="#21497f"/></g>
 <path d="M315.0 375.0L297.2 385.7V389.7L315.0 379.0z" fill="url(#s00)"/><path d="M297.2 385.7L271.8 382.4V386.4L297.2 389.7z" fill="url(#s01)"/><path d="M271.8 382.4L264.1 368.4V372.4L271.8 386.4z" fill="url(#s02)"/><polygon points="315.0,375.0 297.2,385.7 271.8,382.4 264.1,368.4 281.9,357.7 307.4,361.0" fill="#1c2029"/>
+<g class="b" style="animation-delay:0.45s"><path d="M894.3 304.8L876.5 315.5V392.4L894.3 381.7z" fill="url(#s20)"/><path d="M876.5 315.5L851.0 312.2V389.1L876.5 392.4z" fill="url(#s21)"/><path d="M851.0 312.2L843.4 298.2V375.1L851.0 389.1z" fill="url(#s22)"/><polygon points="894.3,304.8 876.5,315.5 851.0,312.2 843.4,298.2 861.2,287.5 886.6,290.8" fill="#21497f"/></g>
 <path d="M447.8 377.7L430.0 388.4V392.4L447.8 381.7z" fill="url(#s00)"/><path d="M430.0 388.4L404.6 385.1V389.1L430.0 392.4z" fill="url(#s01)"/><path d="M404.6 385.1L396.9 371.1V375.1L404.6 389.1z" fill="url(#s02)"/><polygon points="447.8,377.7 430.0,388.4 404.6,385.1 396.9,371.1 414.7,360.5 440.2,363.7" fill="#1c2029"/>
 <path d="M580.6 380.5L562.8 391.1V395.1L580.6 384.5z" fill="url(#s00)"/><path d="M562.8 391.1L537.4 387.9V391.9L562.8 395.1z" fill="url(#s01)"/><path d="M537.4 387.9L529.8 373.9V377.9L537.4 391.9z" fill="url(#s02)"/><polygon points="580.6,380.5 562.8,391.1 537.4,387.9 529.8,373.9 547.6,363.2 573.0,366.5" fill="#1c2029"/>
 <path d="M134.2 380.5L116.4 391.2V395.2L134.2 384.5z" fill="url(#s00)"/><path d="M116.4 391.2L90.9 387.9V391.9L116.4 395.2z" fill="url(#s01)"/><path d="M90.9 387.9L83.3 373.9V377.9L90.9 391.9z" fill="url(#s02)"/><polygon points="134.2,380.5 116.4,391.2 90.9,387.9 83.3,373.9 101.1,363.2 126.5,366.5" fill="#1c2029"/>
@@ -148,6 +149,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",He
 <text x="313" y="526" font-size="20" text-anchor="middle">Oct</text>
 <text x="505" y="493" font-size="20" text-anchor="middle">Nov</text>
 <text x="745" y="452" font-size="20" text-anchor="middle">Dec</text>
-<text class="n" x="46" y="92" font-size="60" letter-spacing="-2">242</text>
+<text class="n" x="46" y="92" font-size="60" letter-spacing="-2">250</text>
 <text x="48" y="124" font-size="22">contributions in the last year</text>
 </g></svg>
